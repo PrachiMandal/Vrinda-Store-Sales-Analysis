@@ -23,5 +23,3 @@ An interactive Excel dashboard analysing 2022 sales for Vrinda Store, an Indian 
 ## Tools
 Microsoft Excel: Pivot Tables, Pivot Charts, Slicers
 
-## Credit
-Dataset and project guide: Rishabh Mishra's Excel tutorial on YouTube.
